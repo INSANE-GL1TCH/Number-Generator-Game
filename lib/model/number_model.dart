@@ -1,6 +1,4 @@
-
 import 'dart:math';
-
 class NumberModel {
   int number1 = 0;
   int number2 = 0;

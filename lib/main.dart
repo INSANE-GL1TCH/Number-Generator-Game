@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
-import 'app.dart';
+import 'package:numbergame/app.dart';
+
 
 void main() {
   runApp(const MyApp());
